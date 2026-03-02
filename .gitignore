@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data files (don't commit large datasets)
+data/*.csv
+
+# Output files (don't commit generated files)
+output/*.png
+output/*.txt
+output/*.pkl
+
+# Keep placeholder files
+!data/.gitkeep
+!output/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
