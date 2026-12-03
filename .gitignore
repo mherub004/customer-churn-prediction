@@ -6,14 +6,15 @@ __pycache__/
 .Python
 venv/
 ENV/
+.venv/
 *.egg-info/
 dist/
 build/
 
-# Data files (don't commit large datasets)
+# Data files
 data/*.csv
 
-# Output files (don't commit generated files)
+# Generated outputs
 output/*.png
 output/*.txt
 output/*.pkl
@@ -31,5 +32,19 @@ output/*.pkl
 .DS_Store
 Thumbs.db
 
-# Environment
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+!.env.template
+secrets/
+credentials/
+
+# Private keys and cloud credentials
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.azure/
+.gcloud/
